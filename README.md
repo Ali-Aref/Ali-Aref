@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://aliaref.dev"><img alt="Website" src="https://img.shields.io/badge/aliaref.dev-111111?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/aliaref-dev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:aliaref.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/ali-aref"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://aliaref.dev"><img alt="Website" src="https://img.shields.io/badge/Website-aliaref.dev-111111?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=333333" /></a>
+  <a href="https://www.linkedin.com/in/aliaref-dev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ali--aref--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=333333" /></a>
+  <a href="mailto:aliaref.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=333333" /></a>
+  <a href="https://github.com/ali-aref"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-ali--aref-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=333333" /></a>
 </p>
 
 ## About
