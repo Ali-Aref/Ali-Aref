@@ -7,11 +7,11 @@
 
 <p align="center">
   <a href="https://aliaref.dev" title="Website"><img src="https://api.iconify.design/ph/globe.svg?color=%2358a6ff&width=30&height=30" alt="Website" width="30" height="30" /></a>
-  &emsp;&emsp;
+  &emsp;
   <a href="https://www.linkedin.com/in/aliaref-dev/" title="LinkedIn"><img src="https://api.iconify.design/ph/linkedin-logo.svg?color=%230a66c2&width=30&height=30" alt="LinkedIn" width="30" height="30" /></a>
-  &emsp;&emsp;
+  &emsp;
   <a href="mailto:aliaref.dev@gmail.com" title="Email"><img src="https://api.iconify.design/ph/envelope-simple.svg?color=%23ea4335&width=30&height=30" alt="Email" width="30" height="30" /></a>
-  &emsp;&emsp;
+  &emsp;
   <a href="https://github.com/ali-aref" title="GitHub"><img src="https://api.iconify.design/ph/github-logo.svg?color=%236e7681&width=30&height=30" alt="GitHub" width="30" height="30" /></a>
 </p>
 
