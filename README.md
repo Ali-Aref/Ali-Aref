@@ -6,10 +6,13 @@
 </p>
 
 <p align="center">
-  <a href="https://aliaref.dev"><img alt="Website" src="https://img.shields.io/badge/Website-aliaref.dev-111111?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=333333" /></a>
-  <a href="https://www.linkedin.com/in/aliaref-dev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ali--aref--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=333333" /></a>
-  <a href="mailto:aliaref.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=333333" /></a>
-  <a href="https://github.com/ali-aref"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-ali--aref-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=333333" /></a>
+  <a href="https://aliaref.dev" title="Website"><img src="https://api.iconify.design/ph/globe.svg?color=%2358a6ff&width=30&height=30" alt="Website" width="30" height="30" /></a>
+  &emsp;&emsp;
+  <a href="https://www.linkedin.com/in/aliaref-dev/" title="LinkedIn"><img src="https://api.iconify.design/ph/linkedin-logo.svg?color=%230a66c2&width=30&height=30" alt="LinkedIn" width="30" height="30" /></a>
+  &emsp;&emsp;
+  <a href="mailto:aliaref.dev@gmail.com" title="Email"><img src="https://api.iconify.design/ph/envelope-simple.svg?color=%23ea4335&width=30&height=30" alt="Email" width="30" height="30" /></a>
+  &emsp;&emsp;
+  <a href="https://github.com/ali-aref" title="GitHub"><img src="https://api.iconify.design/ph/github-logo.svg?color=%236e7681&width=30&height=30" alt="GitHub" width="30" height="30" /></a>
 </p>
 
 ## About
