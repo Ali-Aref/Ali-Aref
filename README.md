@@ -1,91 +1,92 @@
+<h1 align="center">Ali Aref</h1>
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&lines=Mobile+App+Developer;React+and+React+Native+Lover;Node.js+Backend+Engineer" />
+  <strong>Senior Mobile App Developer</strong> · React Native · TypeScript · Node.js<br />
+  Building reliable Android & iOS apps — from payment flows to offline-first products.
 </p>
-<h3 align="center">Mobile App Developer | Open Source Enthusiast | Linux Lover </h3>
+
+<p align="center">
+  <a href="https://aliaref.dev"><img alt="Website" src="https://img.shields.io/badge/aliaref.dev-111111?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/aliaref-dev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:aliaref.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/ali-aref"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+</p>
+
+## About
+
+I'm a mobile developer based in Kabul, Afghanistan, focused on Android and iOS. I build end-to-end products with **React Native** and **TypeScript**, and work comfortably across the stack with **React/Next.js** and **Node.js/NestJS/Django**. I care about performance, secure flows, and the details that make an app feel right.
+
+## Currently
+
+- Leading the frontend team at **Parsa Technologies**, building payment and POS apps with NFC/HCE, secure encryption, and App Store / Play Store releases.
+- Maintaining **Afghanistan Province Charts**, an open-source React choropleth for all 34 provinces in English, Dari, and Pashto.
+- Building offline-first mobile apps that keep working when the network doesn't.
+
+## Tech stack
+
+| Area | Stack |
+| --- | --- |
+| **Languages** | TypeScript · JavaScript · Python · Kotlin · Java |
+| **Mobile** | React Native · Expo · EAS · Android · iOS |
+| **Frontend** | React · Next.js · Tailwind CSS · shadcn/ui |
+| **Backend** | Node.js · NestJS · Fastify · Django · REST APIs |
+| **Data** | PostgreSQL · MongoDB · Firebase · Supabase |
+| **Tooling** | Git · Docker · GitHub Actions · Linux · Neovim |
+
+## Selected work
+
+- **[Afghanistan Province Charts](https://github.com/Ali-Aref/AfghanistanProvinceChart)** — An accessible React map and choropleth for all 34 provinces, with English, Dari, and Pashto support. [Live demo](https://afghanistan-province-chart.aliaref.dev/)
+- **[Nature Sound](https://play.google.com/store/apps/details?id=dev.aliaref.naturesound)** — An offline, ad-free ambient sound mixer with custom mixes and a sleep timer.
+- **[BMI Calculator](https://play.google.com/store/apps/details?id=dev.aliaref.bmi)** — A WHO-based BMI calculator for adults and children, with 50K+ downloads.
+- **[QReader](https://play.google.com/store/apps/details?id=dev.aliaref.QRCodeScanner)** — A minimal QR code scanner built for quick, straightforward scanning.
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ali-aref&show_icons=true&hide=contribs&hide_border=true&bg_color=00000000&theme=tokyonight&rank_icon=github" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ali-aref&show_icons=true&hide=contribs&hide_border=true&bg_color=00000000&theme=default&rank_icon=github" />
+    <img height="165" alt="Ali's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ali-aref&show_icons=true&hide=contribs&hide_border=true&bg_color=00000000&theme=default&rank_icon=github" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ali-aref&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ali-aref&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&theme=default" />
+    <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ali-aref&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&theme=default" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ali-aref&theme=tokyonight&background=00000000&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ali-aref&theme=default&background=00000000&hide_border=true" />
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=ali-aref&theme=default&background=00000000&hide_border=true" />
+  </picture>
+</p>
+
+## Setup
+
+```bash
+OS        Arch Linux · i3
+Editor    Neovim
+Terminal  Zsh · Alacritty · tmux
+Browser   Brave · Zen
+```
 
 ---
 
-I’m a passionate developer who loves crafting intuitive digital experiences. I specialize in building fast, reliable apps from backend APIs to mobile UIs.
+<p align="center">
+  <sub><em>“The best code is the one you don't have to write twice.”</em></sub>
+</p>
 
-### Tech Stack
-
-- **Languages**: JavaScript (ES6+), TypeScript, Python
-- **Frontend**: React.js, Next.js, Tailwind CSS, Shadecn UI
-- **Mobile**: React Native, Expo, Custom Dev Builds
-- **Backend**: Node.js (Fastify), Django
-- **Database**: PostgreSQL, Drizzle, Prisma, Sequelize
-- **DevOps**: Docker, GitHub Actions, EAS, Linux
-
-
-### Currently Working On
-
-- A cross-platform eCommerce app built with Expo + React Native  
-- Full-stack projects using Django REST APIs + React frontend  
-- Integrating TanStack Query for complex cache flows
-
-
-### Developer Gear
-
-```bash
-OS:        Arch Linux / WM-i3
-Editor:    Neovim
-Terminal:  Zsh / Alacritty / tmux
-Browser:   Brave/Zen
-```
 <!--
 ### Open Source Contributions
 
 These are some FOSS projects I’ve contributed to via PRs:
 
 - 🧩 [`Friendly Snippets`](https://github.com/rafamadriz/friendly-snippets) – Set of preconfigured snippets for different languages.
-- 🌐 [`django-rest-framework`](https://github.com/encode/django-rest-framework)  
-- ⚛️ [`react-hook-form`](https://github.com/react-hook-form/react-hook-form)  
-- 🔥 [`react-query`](https://github.com/TanStack/query) (TanStack Query)  
+- 🌐 [`django-rest-framework`](https://github.com/encode/django-rest-framework)
+- ⚛️ [`react-hook-form`](https://github.com/react-hook-form/react-hook-form)
+- 🔥 [`react-query`](https://github.com/TanStack/query) (TanStack Query)
 
 > Got a cool open-source project? I’d love to contribute.
 -->
-
-### Contact
-
-- Website: [aliaref.dev](https://aliaref.dev)  
-- Email: aliaref.dev@gmail.com  
-- LinkedIn: [linkedin.com/in/ali-arefjs](https://linkedin.com/in/ali-arefjs)
-
-### Languages and Tools
-<!-- Row 1 -->
-<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px;">
-  <img alt="JavaScript" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img alt="TypeScript" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img alt="React" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-  <img alt="React-Native" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" />
-  <img alt="Nextjs" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
-  <img alt="Nodejs" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img alt="NestJS" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" />
-  <img alt="Python" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img alt="Django" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" />
-  <img alt="Django-Rest" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original.svg" />
-  <img alt="Git" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img alt="GitHub" width="45" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/github/github-original-wordmark.svg" />
-</div>
-<!-- Row 2 -->
-<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px;">
-  <img alt="Neovim" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" />
-  <img alt="Android" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" />
-  <img alt="Apple" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" />
-</div>
-
-### Streak
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ali-aref&theme=dark" />
-    <img src="https://streak-stats.demolab.com?user=MastooraTurkmen&theme=default"/>
-</picture>
-
-### Stats
-<div>
-  <img height="165" align="left" src="https://github-readme-stats.vercel.app/api?username=ali-aref&show_icons=true&theme=codeSTACKr&hide=contribs" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ali-aref&layout=compact&show_icons=true&theme=codeSTACKr" />
-</div>
----
-
-_“The best code is the one you don’t have to write twice.”_
-
